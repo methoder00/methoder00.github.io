@@ -1,11 +1,136 @@
----
-layout: blog
-title: Blog
-description: >
-  The official Hydejack blog. Version updates, example content and how-to guides on how to blog with Jekyll.
-last_modified_at: 2018-08-03
-no_link_title: false 
-no_excerpt: false 
-hide_image: false
-cover: true
----
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sunwoo Park at KAIST. Research in robot learning, world models, and 3D/4D vision. DPP, CRePE, and G4S.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Sunwoo Park | KAIST</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="header">
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#talks">Talks</a>
+        <a href="https://methoder00.github.io/cv/internship.html">Detailed CV</a>
+        <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="profile" id="about" aria-labelledby="name">
+        <div class="profile-main" id="top">
+          <p class="eyebrow">KAIST · ROBOT LEARNING &amp; COMPUTER VISION</p>
+          <h1 id="name">Sunwoo Park <span class="native-name" lang="ko">박선우</span></h1>
+          <p class="intro">I study visual intelligence and how it connects to action.</p>
+          <p class="body-copy">My research spans dynamic robotic manipulation with world models, camera-controlled video generation, and geometrically grounded 4D generation.</p>
+          <ul class="interests" aria-label="Research interests">
+            <li>Robot Learning</li><li>World Models</li><li>3D / 4D Vision</li>
+          </ul>
+        </div>
+        <aside class="profile-aside" aria-label="Portrait, affiliation and contact">
+          <a class="portrait-link" href="https://scholar.google.com/citations?user=B1oel0kAAAAJ" aria-label="Sunwoo Park on Google Scholar">
+            <img class="portrait" src="assets/sunwoo-park.jpg" alt="Sunwoo Park" width="196" height="256">
+          </a>
+          <div class="profile-details">
+          <p class="detail-label">AFFILIATION</p>
+          <p><strong>KAIST</strong><br>Kim Jaechul Graduate School of AI<br><a href="https://bispl-website.github.io/">BISPL Lab ↗</a></p>
+          <p class="detail-label">CONTACT</p>
+          <a href="mailto:sunwoo_p@kaist.ac.kr">sunwoo_p@kaist.ac.kr ↗</a>
+          <a class="scholar-link" href="https://scholar.google.com/citations?user=B1oel0kAAAAJ">Google Scholar ↗</a>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section education" id="education" aria-labelledby="education-title">
+        <div class="section-label"><span class="index">01</span><h2 id="education-title">Education</h2></div>
+        <div class="section-body">
+          <div class="education-entry">
+            <h3>KAIST</h3>
+            <p>M.S. student · Kim Jaechul Graduate School of AI<br>Sep. 2025–Present</p>
+            <a class="text-link" href="https://bispl-website.github.io/">BISPL Lab <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="education-entry">
+            <h3>Hanyang University</h3>
+            <p>B.S. · Electrical Engineering (EE)<br>2015–2024</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section research" id="research" aria-labelledby="research-title">
+        <div class="section-label"><span class="index">02</span><h2 id="research-title">Research</h2></div>
+        <div class="section-body">
+          <p class="section-caption">Publications &amp; research <span>3 SELECTED WORKS</span></p>
+          <article class="project featured" aria-labelledby="dpp-title">
+            <div class="project-top"><span class="project-number">01 /</span><span class="project-category">ROBOT LEARNING</span></div>
+            <h3 id="dpp-title">DPP</h3>
+            <p class="project-subtitle" lang="en">Dynamic Manipulation with World-Action Models via Counterfactual Planning</p>
+            <p class="authors"> <strong>Sunwoo Park</strong>*, Wonbin Lee*, Seonghyun Jin*, Youngmin Kim*, Jangho Park, Jong Chul Ye</p>
+            <p class="project-description">Planning interactions with moving objects through world action models and counterfactual observations.</p>
+            <div class="project-footer"><span class="contribution">arXiv preprint · 2026 · Co-first author</span><a class="text-link" href="https://arxiv.org/abs/2609.33172" aria-label="Read DPP on arXiv">Paper <span aria-hidden="true">↗</span></a><a class="text-link" href="https://methoder00.github.io/DPP/">Project <span aria-hidden="true">↗</span></a></div>
+            <a class="project-figure" href="assets/dpp-figure.jpg" target="_blank" rel="noopener" aria-label="Open DPP main figure at full size (new tab)">
+              <img src="assets/dpp-figure.jpg" alt="Reactive and predictive robot planning compared with the DPP pipeline." width="3200" height="1734" loading="lazy">
+              <span>View figure ↗</span>
+            </a>
+          </article>
+          <article class="project publication" aria-labelledby="crepe-title">
+            <div class="project-top"><span class="project-number">02 /</span><span class="project-category">VIDEO GENERATION · 2026</span></div>
+            <h3 id="crepe-title">CRePE</h3>
+            <p class="project-subtitle" lang="en">Curved Ray Expectation Positional Encoding for Unified-Camera-Controlled Video Generation</p>
+            <p class="authors" lang="en">Seonghyun Jin*, Youngmin Kim*, <strong>Sunwoo Park</strong>*, Jong Chul Ye</p>
+            <p class="project-description">Depth-aware ray positional encoding for video generation across camera motions and lens geometries.</p>
+            <div class="project-footer"><span class="contribution">NeurIPS 2026 · Co-first author</span><a class="text-link" href="https://arxiv.org/abs/2605.12938" aria-label="Read CRePE on arXiv">Paper <span aria-hidden="true">↗</span></a></div>
+            <a class="project-figure" href="assets/crepe-figure.png" target="_blank" rel="noopener" aria-label="Open CRePE main figure at full size (new tab)">
+              <img src="assets/crepe-figure.png" alt="Wide-angle and fisheye video generation with predicted geometry." width="1279" height="809" loading="lazy">
+              <span>View figure ↗</span>
+            </a>
+          </article>
+          <article class="project publication" aria-labelledby="g4s-title">
+            <div class="project-top"><span class="project-number">03 /</span><span class="project-category">4D GENERATION · 2026</span></div>
+            <h3 id="g4s-title">G4S</h3>
+            <p class="project-subtitle" lang="en">Geometric 4D Stitching for Grounded 4D Generation</p>
+            <p class="authors" lang="en"><strong>Sunwoo Park</strong>, Taesung Kwon, Jong Chul Ye</p>
+            <p class="project-description">Geometrically grounded 4D stitches that complete missing scene regions and support dynamic scene expansion and editing.</p>
+            <div class="project-footer"><span class="contribution">arXiv preprint · 2026 · First author</span><a class="text-link" href="https://arxiv.org/abs/2605.09984" aria-label="Read G4S on arXiv">Paper <span aria-hidden="true">↗</span></a></div>
+            <a class="project-figure" href="assets/g4s-figure.jpg" target="_blank" rel="noopener" aria-label="Open G4S main figure at full size (new tab)">
+              <img src="assets/g4s-figure.jpg" alt="Geometric 4D stitching from source views to an augmented mesh and novel views." width="4656" height="2962" loading="lazy">
+              <span>View figure ↗</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="talks" aria-labelledby="talks-title">
+        <div class="section-label"><span class="index">03</span><h2 id="talks-title">Talks</h2></div>
+        <div class="section-body">
+          <article class="project featured" aria-labelledby="rl-title">
+            <div class="project-top"><span class="project-number">01 /</span></div>
+            <h3 id="rl-title">REINFORCEMENT LEARNING</h3>
+            <p class="project-subtitle"><a href="slides/rl.html">The Geometry of Policy Optimization</a></p>
+            <p class="project-description">How does a reward change a policy? Adjust the reward landscape, explore unfamiliar actions and follow one policy gradient update.</p>
+            <div class="project-footer"><span class="contribution">Interactive slides · 8 pages</span>
+              <a class="text-link" href="slides/rl.html#1">Part 1 · Policy geometry ↗</a>
+              <a class="text-link" href="slides/rl.html#6">Part 2 · Learning from samples ↗</a>
+            </div>
+            <a class="project-figure" href="slides/rl.html#4"><img src="assets/rl-preview.png" alt="Three surfaces showing how rewards change a policy in log space" width="1120" height="630"><span>Explore the landscape ↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-label"><span class="index">04</span><h2 id="contact-title">Contact</h2></div>
+        <div class="section-body">
+          <p class="contact-heading">Get in touch<span class="dot">.</span></p>
+          <p class="body-copy">For research discussions and collaboration, feel free to email me.</p>
+          <a class="email" href="mailto:sunwoo_p@kaist.ac.kr">sunwoo_p@kaist.ac.kr <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer><span>© 2026 Sunwoo Park</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+  </div>
+</body>
+</html>
