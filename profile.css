@@ -50,3 +50,7 @@ footer{display:flex;justify-content:space-between;border-top:1px solid var(--lin
 @media print{.page{width:100%}.header,footer{display:none}.profile{padding-top:0}.project{break-inside:avoid}.section{padding:16px 0}a{color:var(--ink)}}
 @media(max-width:480px){.header nav{width:100%;justify-content:space-between;gap:4px;font-size:11px}}
 .skip:not(:focus){clip-path:inset(100%)}
+
+.coauthored{border-top:1px solid var(--line);margin-top:18px;padding-top:18px}
+.coauthored h3{font-size:13px}
+.coauthored p strong{color:var(--ink)}
